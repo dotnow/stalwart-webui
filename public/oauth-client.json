@@ -1,7 +1,6 @@
 {
-  "client_name": "Stalwart Web Interface",
+  "client_name": "DotNow",
   "client_uri": "https://stalw.art",
-  "logo_uri": "logo.svg",
   "redirect_uris": ["oauth/callback"],
   "post_logout_redirect_uris": ["login"],
   "token_endpoint_auth_method": "none",
